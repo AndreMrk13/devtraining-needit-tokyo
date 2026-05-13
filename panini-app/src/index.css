@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; background: #f8fafc; }
+  #root { width: 100%; text-align: left; }
+}
+
+@layer components {
+  .card-have    { @apply bg-green-50 border-green-400; }
+  .card-missing { @apply bg-red-50   border-red-300;   }
+  .card-dup     { @apply bg-amber-50  border-amber-400; }
+
+  .btn {
+    @apply inline-flex items-center gap-1.5 px-3 py-2 rounded-lg font-medium text-sm
+           transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1;
+  }
+  .btn-primary  { @apply btn bg-blue-700  text-white hover:bg-blue-800  focus:ring-blue-500;  }
+  .btn-success  { @apply btn bg-green-600 text-white hover:bg-green-700 focus:ring-green-500; }
+  .btn-danger   { @apply btn bg-red-500   text-white hover:bg-red-600   focus:ring-red-500;   }
+  .btn-ghost    { @apply btn bg-gray-100  text-gray-700 hover:bg-gray-200 focus:ring-gray-400; }
+  .btn-amber    { @apply btn bg-amber-500 text-white hover:bg-amber-600 focus:ring-amber-400; }
+}
