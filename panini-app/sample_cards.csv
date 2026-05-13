@@ -1,0 +1,111 @@
+numero,pais,nombre,categoria
+1,Oficial,Portada Album WC 2026,portada
+2,Oficial,Mascota Pique,especial
+3,Oficial,Trofeo FIFA World Cup,especial
+4,Oficial,Estadio MetLife (New York),estadio
+5,Oficial,Estadio AT&T (Dallas),estadio
+6,Oficial,Estadio SoFi (Los Angeles),estadio
+7,Oficial,Estadio Azteca (Ciudad de Mexico),estadio
+8,Oficial,Estadio BC Place (Vancouver),estadio
+9,Oficial,Estadio Gillette (Boston),estadio
+10,Oficial,Intro FIFA World Cup 2026,especial
+11,Argentina,Escudo,escudo
+12,Argentina,Lionel Messi,jugador
+13,Argentina,Angel Di Maria,jugador
+14,Argentina,Lautaro Martinez,jugador
+15,Argentina,Rodrigo De Paul,jugador
+16,Argentina,Emiliano Martinez,jugador
+17,Argentina,Nicolas Otamendi,jugador
+18,Argentina,Alexis Mac Allister,jugador
+19,Argentina,Julian Alvarez,jugador
+20,Argentina,Cristian Romero,jugador
+21,Argentina,Leandro Paredes,jugador
+22,Argentina,Paulo Dybala,jugador
+23,Brasil,Escudo,escudo
+24,Brasil,Vinicius Jr.,jugador
+25,Brasil,Rodrygo,jugador
+26,Brasil,Endrick,jugador
+27,Brasil,Raphinha,jugador
+28,Brasil,Alisson Becker,jugador
+29,Brasil,Marquinhos,jugador
+30,Brasil,Bruno Guimaraes,jugador
+31,Brasil,Lucas Paqueta,jugador
+32,Brasil,Gabriel Martinelli,jugador
+33,Brasil,Casemiro,jugador
+34,Brasil,Ederson,jugador
+35,Francia,Escudo,escudo
+36,Francia,Kylian Mbappe,jugador
+37,Francia,Antoine Griezmann,jugador
+38,Francia,Aurelien Tchouameni,jugador
+39,Francia,Mike Maignan,jugador
+40,Francia,Jules Kounde,jugador
+41,Francia,Dayot Upamecano,jugador
+42,Francia,Ousmane Dembele,jugador
+43,Francia,William Saliba,jugador
+44,Francia,Randal Kolo Muani,jugador
+45,Francia,N'Golo Kante,jugador
+46,Francia,Theo Hernandez,jugador
+47,España,Escudo,escudo
+48,España,Lamine Yamal,jugador
+49,España,Pedri,jugador
+50,España,Gavi,jugador
+51,España,Alvaro Morata,jugador
+52,España,Rodri,jugador
+53,España,Dani Carvajal,jugador
+54,España,Nico Williams,jugador
+55,España,David Raya,jugador
+56,España,Fabian Ruiz,jugador
+57,España,Mikel Merino,jugador
+58,España,Alejandro Grimaldo,jugador
+59,Inglaterra,Escudo,escudo
+60,Inglaterra,Jude Bellingham,jugador
+61,Inglaterra,Harry Kane,jugador
+62,Inglaterra,Phil Foden,jugador
+63,Inglaterra,Bukayo Saka,jugador
+64,Inglaterra,Declan Rice,jugador
+65,Inglaterra,Jordan Pickford,jugador
+66,Inglaterra,Marcus Rashford,jugador
+67,Inglaterra,Trent Alexander-Arnold,jugador
+68,Inglaterra,Kyle Walker,jugador
+69,Inglaterra,Cole Palmer,jugador
+70,Inglaterra,Anthony Gordon,jugador
+71,Alemania,Escudo,escudo
+72,Alemania,Florian Wirtz,jugador
+73,Alemania,Jamal Musiala,jugador
+74,Alemania,Kai Havertz,jugador
+75,Alemania,Leroy Sane,jugador
+76,Alemania,Manuel Neuer,jugador
+77,Alemania,Joshua Kimmich,jugador
+78,Alemania,Toni Kroos,jugador
+79,Alemania,Robert Andrich,jugador
+80,Alemania,Antonio Rudiger,jugador
+81,Alemania,Niclas Fullkrug,jugador
+82,Alemania,Benjamin Henrichs,jugador
+83,Portugal,Escudo,escudo
+84,Portugal,Cristiano Ronaldo,jugador
+85,Portugal,Bruno Fernandes,jugador
+86,Portugal,Ruben Dias,jugador
+87,Portugal,Rafael Leao,jugador
+88,Portugal,Bernardo Silva,jugador
+89,Portugal,Vitinha,jugador
+90,Portugal,Goncalo Ramos,jugador
+91,Portugal,Nuno Mendes,jugador
+92,Portugal,Diogo Costa,jugador
+93,Portugal,Joao Cancelo,jugador
+94,Portugal,Otavio,jugador
+95,México,Escudo,escudo
+96,México,Guillermo Ochoa,jugador
+97,México,Hirving Lozano,jugador
+98,México,Carlos Vela,jugador
+99,México,Santiago Gimenez,jugador
+100,México,Edson Alvarez,jugador
+167,Leyendas,Pele,leyenda
+168,Leyendas,Diego Maradona,leyenda
+169,Leyendas,Ronaldo Nazario,leyenda
+170,Leyendas,Zinedine Zidane,leyenda
+171,Leyendas,Ronaldinho,leyenda
+172,Leyendas,Thierry Henry,leyenda
+179,Especiales,Mejores Goles del Mundial,especial
+180,Especiales,Golden Boot - Maximo Goleador,especial
+181,Especiales,Golden Glove - Mejor Portero,especial
+182,Especiales,FIFA Best XI,especial
